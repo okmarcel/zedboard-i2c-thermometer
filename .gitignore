@@ -1,0 +1,42 @@
+# Vivado
+build
+
+.Xil/
+**/.Xil/
+**/*.cache/
+**/*.runs/
+**/*.sim/
+**/*.gen/
+**/*.hw/
+**/*.ip_user_files/
+
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+
+*.pb
+*.wdb
+*.wcfg
+*.vcd
+*.fst
+
+*.bit
+*.bin
+*.dcp
+*.ltx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# System and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
