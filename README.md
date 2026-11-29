@@ -5,6 +5,8 @@ development board and the Digilent TMP2 temperature sensor.
 
 ## System Architecture
 
+![System Architecture](docs/system_architecture.svg)
+
 The system consists of the following components:
 - I2C Master - handles communication with the temperature sensor, including
   register read and write operations.
