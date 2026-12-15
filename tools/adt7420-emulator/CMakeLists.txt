@@ -15,13 +15,15 @@ pico_sdk_init()
 add_executable(adt7420_emulator
     src/main.c
 	src/adt7420.c
+	src/i2c_slave.c
 )
 
 target_link_libraries(adt7420_emulator PRIVATE
     pico_stdlib
+	hardware_adc
+	hardware_sync
     hardware_i2c
     pico_i2c_slave
-	hardware_adc
 )
 
 pico_enable_stdio_usb(adt7420_emulator 1)
