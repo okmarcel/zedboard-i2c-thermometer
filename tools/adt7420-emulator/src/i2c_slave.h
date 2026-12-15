@@ -3,6 +3,6 @@
 
 #include "adt7420.h"
 
-void adt7420_i2c_init(adt7420_t *device);
+void adt7420_i2c_init(adt7420_t* device);
 
 #endif

@@ -29,19 +29,19 @@ typedef struct {
 void adt7420_init(adt7420_t *device);
 
 void adt7420_set_temperature(
-    adt7420_t *device, int16_t temperature
+    adt7420_t* device, int16_t temperature
 );
 
 int16_t adt7420_get_temperature(
-    const adt7420_t *device
+    const adt7420_t* device
 );
 
 uint8_t adt7420_read_register(
-    const adt7420_t *device, uint8_t address
+    const adt7420_t* device, uint8_t address
 );
 
 void adt7420_write_register(
-    adt7420_t *device, uint8_t address, uint8_t value
+    adt7420_t* device, uint8_t address, uint8_t value
 );
 
 #endif

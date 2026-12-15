@@ -34,17 +34,26 @@ int main(void) {
 
 		adt7420_set_temperature(&sensor, temperature_raw);
 
-		uint8_t id = adt7420_read_register(&sensor, ADT7420_REG_ID);
-		uint8_t msb = adt7420_read_register(&sensor, ADT7420_REG_TEMP_MSB);
-		uint8_t lsb = adt7420_read_register(&sensor, ADT7420_REG_TEMP_LSB);
-		uint8_t config = adt7420_read_register(&sensor, ADT7420_REG_CONFIG);
+		uint8_t id = adt7420_read_register(
+			&sensor, ADT7420_REG_ID
+		);
+		uint8_t msb = adt7420_read_register(
+			&sensor, ADT7420_REG_TEMP_MSB
+		);
+		uint8_t lsb = adt7420_read_register(
+			&sensor, ADT7420_REG_TEMP_LSB
+		);
+		uint8_t config = adt7420_read_register(
+			&sensor, ADT7420_REG_CONFIG
+		);
 
 		restore_interrupts(irq_state);
 
 		int32_t temp_abs = abs(temperature_raw);
 
 		printf(
-			"ADC: %4u | ID: 0x%02X | CFG: 0x%02X | REG: 0x%02X%02X | TEMP: %s%d.%02d C\n",
+			"ADC: %4u | ID: 0x%02X | CFG: 0x%02X | "
+			"REG: 0x%02X%02X | TEMP: %s%d.%02d C\n",
 			(unsigned)adc_value,
 			(unsigned)id,
 			(unsigned)config,
