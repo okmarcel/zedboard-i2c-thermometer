@@ -1,0 +1,3 @@
+[submodule "tools/adt7420-emulator/pico-sdk"]
+	path = tools/adt7420-emulator/pico-sdk
+	url = https://github.com/raspberrypi/pico-sdk.git
